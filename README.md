@@ -1,6 +1,6 @@
 # Hey, I'm Fran 👋
 
-I'm a developer based in the UK, working mostly in PHP on backend systems and API integrations. I graduated with a First in Creative Computing, spent a semester studying in Sydney, and I've been building things ever since.
+I'm a developer based in the UK with a year of experience building backend systems and API integrations, primarily in PHP. I graduated with a 1st class degree in Creative Computing, spent a semester studying in Sydney, and enjoy solving problems with code
 
 ### Tech Stack
 
